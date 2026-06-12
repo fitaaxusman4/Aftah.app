@@ -1,0 +1,8 @@
+{
+  "name": "Aftah",
+  "description": "Interactive English learning platform designed for Somali speakers, featuring level-based lessons, progressive learning path locks, interactive quizzes, and an AI Teacher powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

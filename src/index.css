@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+:root {
+  color-scheme: light !important;
+}
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --color-primary: #2563eb;
+  --color-primary-container: #2563eb;
+  --color-on-primary-container: #ffffff;
+  --color-surface-container-low: #f8fafc;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface: #1e293b;
+  --color-on-surface-variant: #475569;
+  --color-outline-variant: #cbd5e1;
+  --color-tertiary: #2563eb;
+  --color-tertiary-container: #2563eb;
+}
+
+/* Custom styles matching premium ed-tech branding */
+body {
+  font-family: var(--font-sans);
+  background-color: #ffffff;
+  color: #1e293b;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  referrer-policy: no-referrer;
+}
